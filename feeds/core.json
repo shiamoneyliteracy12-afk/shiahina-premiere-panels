@@ -1,5 +1,5 @@
 {
-  "version": "0.2.14",
-  "zip": "https://github.com/shiamoneyliteracy12-afk/shiahina-premiere-panels/releases/download/core-v0.2.14/shiahina-core-0.2.14.zip",
-  "notes": "Codex でも動くようにしました（AIで仕上げ・テロップの区切りは、Claude Code が無ければ Codex を使います）"
+  "version": "0.2.15",
+  "zip": "https://github.com/shiamoneyliteracy12-afk/shiahina-premiere-panels/releases/download/core-v0.2.15/shiahina-core-0.2.15.zip",
+  "notes": "テロップが「一番上の空いているトラック」に入るようにしました（V2に映像があっても止まりません）。白文字テロップの行間を少し広げました（-20）"
 }
