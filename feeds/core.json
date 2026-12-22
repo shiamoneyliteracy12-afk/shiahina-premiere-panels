@@ -1,5 +1,5 @@
 {
-  "version": "0.2.15",
-  "zip": "https://github.com/shiamoneyliteracy12-afk/shiahina-premiere-panels/releases/download/core-v0.2.15/shiahina-core-0.2.15.zip",
-  "notes": "テロップが「一番上の空いているトラック」に入るようにしました（V2に映像があっても止まりません）。白文字テロップの行間を少し広げました（-20）"
+  "version": "0.2.16",
+  "zip": "https://github.com/shiamoneyliteracy12-afk/shiahina-premiere-panels/releases/download/core-v0.2.16/shiahina-core-0.2.16.zip",
+  "notes": "座布団とマーカー線が、テロップのクリップの中に入るようになりました。クリップは1つのままで、プロパティから大きさや色を直せます"
 }
